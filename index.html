@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Registration Form</title><link rel="icon" href="favicon.svg" type="image/svg+xml">
+<style>
+*{box-sizing:border-box}body{margin:0;padding:30px 15px;font-family:Arial,sans-serif;background:#f3f5f9;color:#222}
+h1{text-align:center;color:#243b64}.wrap{max-width:760px;margin:auto;padding:22px;background:white;border:1px solid #d5dbe5;border-radius:10px;box-shadow:0 4px 16px #00000012}
+table{width:100%;border-collapse:collapse}th{background:#e8edf6;color:#243b64;padding:12px}td{border:1px solid #d7dce5;padding:10px;vertical-align:middle}td:first-child{width:29%;font-weight:600}
+input:not([type=radio]):not([type=checkbox]):not([type=file]),select,textarea{width:100%;padding:9px;border:1px solid #bfc7d4;border-radius:5px;font:inherit}
+.choice{display:inline-block;margin:0 12px 5px 0}.terms{text-align:center;margin-top:16px;font-size:14px}.buttons{text-align:center;padding-top:15px}
+button{padding:10px 25px;border:0;border-radius:5px;cursor:pointer;font-size:15px;margin:0 6px}.submit{background:#243b64;color:white}.reset{background:#e3e7ee}
+a{color:#2458a6}@media(max-width:560px){.wrap{padding:12px}td{padding:7px}td:first-child{width:34%}}
+</style></head>
+<body><h1>Registration</h1><div class="wrap">
+<form action="Thankyou.html" method="get">
+<input type="hidden" name="user_id" value="2026001">
+<table>
+<tr><th colspan="2">Personal Data</th></tr>
+<tr><td><label for="first">First Name</label></td><td><input id="first" name="first_name" required pattern="[A-Za-z]+" title="Letters only"></td></tr>
+<tr><td><label for="last">Last Name</label></td><td><input id="last" name="last_name" required pattern="[A-Za-z]+" title="Letters only"></td></tr>
+<tr><td><label for="email">Email</label></td><td><input type="email" id="email" name="email" required></td></tr>
+<tr><td><label for="pass">Password</label></td><td><input type="password" id="pass" name="password" required minlength="8" pattern="(?=.*[a-z])(?=.*[A-Z])(?=.*[0-9])(?=.*[^A-Za-z0-9]).{8,}" title="At least 8 characters with uppercase, lowercase, number and special character"></td></tr>
+<tr><td><label for="repeat">Repeat Password</label></td><td><input type="password" id="repeat" name="repeat_password" required minlength="8" pattern="(?=.*[a-z])(?=.*[A-Z])(?=.*[0-9])(?=.*[^A-Za-z0-9]).{8,}" title="At least 8 characters with uppercase, lowercase, number and special character"></td></tr>
+<tr><td><label for="pic">User Picture</label></td><td><input type="file" id="pic" name="user_picture" accept="image/*"></td></tr>
+<tr><td>Gender</td><td><label class="choice"><input type="radio" name="gender" value="Male" required> Male</label><label class="choice"><input type="radio" name="gender" value="Female"> Female</label></td></tr>
+<tr><td><label for="faculty">Faculty</label></td><td><select id="faculty" name="faculty" required><option value="">Choose your faculty</option><option>Engineering</option><option>Computer Science</option><option>Business</option><option>Medicine</option><option>Arts</option><option>Other</option></select></td></tr>
+<tr><th colspan="2">Interests</th></tr>
+<tr><td>Choose interests</td><td><label class="choice"><input type="checkbox" name="interests" value="Swimming"> Swimming</label><label class="choice"><input type="checkbox" name="interests" value="Reading"> Reading</label><label class="choice"><input type="checkbox" name="interests" value="Programming"> Programming</label><label class="choice"><input type="checkbox" name="interests" value="Sports"> Sports</label></td></tr>
+<tr><td><label for="about">About You</label></td><td><textarea id="about" name="about" rows="4"></textarea></td></tr>
+<tr><th colspan="2">Additional Information</th></tr>
+<tr><td><label for="phone">Phone Number</label></td><td><input type="tel" id="phone" name="phone" required pattern="01[0125][0-9]{8}" placeholder="01XXXXXXXXX" title="11 digits starting with 010, 011, 012 or 015"></td></tr>
+<tr><td><label for="gpa">GPA</label></td><td><input type="number" id="gpa" name="gpa" required min="0" max="4" step="0.1"></td></tr>
+<tr><td><label for="dob">Date of Birth</label></td><td><input type="date" id="dob" name="date_of_birth" required></td></tr>
+</table>
+<div class="terms"><label><input type="checkbox" name="agree" required> I agreed to the <a href="Terms.html" target="_blank" rel="noopener noreferrer">terms and conditions</a></label></div>
+<div class="buttons"><button class="submit" type="submit">Submit</button><button class="reset" type="reset">Reset</button></div>
+</form></div></body></html>
